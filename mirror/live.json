@@ -1,0 +1,8 @@
+{
+  "lives": [
+    {
+      "name": "我的电视（备用）",
+      "url": "https://gcore.jsdelivr.net/gh/i711net/tv-sources@main/mirror/live.m3u"
+    }
+  ]
+}

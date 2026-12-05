@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<title>电视直播</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo-dot"></span>
+    <h1 id="siteName">电视直播</h1>
+    <span class="updated" id="updated"></span>
+  </div>
+  <div class="search">
+    <input id="search" type="search" placeholder="搜索频道，例如 CCTV、翡翠、NHK" autocomplete="off">
+  </div>
+  <button class="ghost" id="btnSubs" title="电视 App 订阅地址">📺 电视订阅</button>
+</header>
+
+<div class="notice" id="notice" hidden></div>
+
+<main class="layout">
+  <aside class="side">
+    <nav class="groups" id="groups"></nav>
+    <label class="filter">
+      <input type="checkbox" id="onlyWeb" checked>
+      <span>只显示网页能播的</span>
+      <em id="hiddenCount"></em>
+    </label>
+    <ul class="channels" id="channels"></ul>
+  </aside>
+
+  <section class="stage">
+    <div class="player">
+      <video id="video" controls playsinline autoplay></video>
+      <div class="overlay" id="overlay">
+        <div class="overlay-box">
+          <div class="spinner" id="spinner" hidden></div>
+          <p id="overlayText">从左边选一个频道开始看</p>
+        </div>
+      </div>
+    </div>
+    <div class="now">
+      <img id="nowLogo" alt="" hidden>
+      <div class="now-text">
+        <h2 id="nowName">未选择频道</h2>
+        <p id="nowMeta"></p>
+      </div>
+      <button class="fav" id="btnFav" title="收藏" hidden>☆</button>
+    </div>
+    <div class="lines" id="lines"></div>
+    <p class="hint">键盘 ↑ ↓ 换台，← → 换线路。打不开时会自动尝试下一条线路。</p>
+  </section>
+</main>
+
+<dialog id="subs">
+  <form method="dialog" class="subs-box">
+    <h3>电视 / 手机 App 订阅地址</h3>
+    <p class="muted">网页和电视 App 用的是同一份频道列表，在 GitHub 改源后两边会同时更新。</p>
+    <div class="sub-row"><span>影视（fongmi/TV）直播配置</span><code id="urlFongmi"></code><button type="button" data-copy="urlFongmi">复制</button></div>
+    <div class="sub-row"><span>通用 M3U（APTV / TiviMate / VLC）</span><code id="urlM3u"></code><button type="button" data-copy="urlM3u">复制</button></div>
+    <div class="sub-row"><span>TXT 格式</span><code id="urlTxt"></code><button type="button" data-copy="urlTxt">复制</button></div>
+    <div class="sub-row"><span>备用 M3U（主站打不开时）</span><code id="urlMirror"></code><button type="button" data-copy="urlMirror">复制</button></div>
+    <p class="muted small">提示：很多频道是 http 地址，或者需要特定请求头，浏览器出于安全限制播不了，但电视 App 可以正常播放。</p>
+    <div class="right"><button value="close">关闭</button></div>
+  </form>
+</dialog>
+
+<script src="vendor/hls.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

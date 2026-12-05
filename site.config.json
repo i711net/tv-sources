@@ -1,0 +1,58 @@
+{
+  "_说明": "整个项目只需要改这个文件里的地址。改完提交到 GitHub，Cloudflare Pages 会自动重新构建。",
+
+  "siteName": "我的电视",
+  "siteUrl": "https://tv.991828.xyz",
+  "githubRepo": "i711net/tv-sources",
+  "branch": "main",
+
+  "announcement": "",
+
+  "app": {
+    "_说明": "电视 App 启动时读取 config.json，发现 latestVersion 比自己新就提示升级",
+    "latestVersion": "",
+    "apkUrl": "",
+    "notes": ""
+  },
+
+  "upstream": {
+    "_说明": "上游公开列表（iptv-org）。enabled 设为 false 即不拉取该文件。",
+    "base": "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/",
+    "blocklist": "https://iptv-org.github.io/api/blocklist.json",
+    "logos": "https://iptv-org.github.io/api/logos.json",
+    "files": [
+      { "file": "cn_cctv", "group": "央视" },
+      { "file": "cn_cgtn", "group": "CGTN" },
+      { "file": "cn", "group": "内地" },
+      { "file": "cn_112114", "group": "内地" },
+      { "file": "cn_yeslivetv", "group": "内地" },
+      { "file": "hk", "group": "香港" },
+      { "file": "mo", "group": "澳门" },
+      { "file": "jp", "group": "日本" },
+      { "file": "kr", "group": "韩国" },
+      { "file": "tw", "group": "台湾", "enabled": false }
+    ]
+  },
+
+  "groupRules": [
+    { "_说明": "按频道名（改名之后）重新分组，从上往下匹配第一条；from 表示只对这些原分组生效", "match": "^CCTV", "group": "央视" },
+    { "match": "^CGTN", "group": "CGTN" },
+    { "match": "卫视$", "group": "卫视", "from": ["内地", "我的频道"] }
+  ],
+
+  "groupOrder": ["我的频道", "央视", "卫视", "CGTN", "内地", "香港", "澳门", "日本", "韩国", "台湾"],
+
+  "epg": [],
+
+  "hideGeoBlocked": false,
+  "hideNot247": false,
+
+  "check": {
+    "_说明": "每天由 GitHub Actions 测源。只有确定失效（域名不存在、拒绝连接、404/410）连续达到 dropAfterDeadDays 天才下架；403、超时等可能是海外 IP 被拦，不算失效。",
+    "enabled": true,
+    "timeoutMs": 10000,
+    "concurrency": 24,
+    "dropAfterDeadDays": 3,
+    "applyToManual": false
+  }
+}

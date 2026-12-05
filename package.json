@@ -1,0 +1,16 @@
+{
+  "name": "tv-sources",
+  "version": "1.0.0",
+  "private": true,
+  "description": "中日韩港澳电视直播源管理：GitHub 管源 → Cloudflare Pages 分发 → 电视 App 和网页版同步",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "update": "node scripts/update.mjs",
+    "update:fast": "node scripts/update.mjs --no-check",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && npx --yes serve dist -l 8080"
+  }
+}

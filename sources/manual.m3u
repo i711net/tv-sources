@@ -1,0 +1,20 @@
+#EXTM3U
+# ================================================================
+# 你自己维护的频道（优先级最高，永远排在最前面、不会被自动下架）
+#
+# 写法：
+#   #EXTINF:-1 group-title="分组名" tvg-logo="台标地址",频道名
+#   播放地址
+#
+# - group-title 不写就归到「我的频道」
+# - 频道名和公开列表里的频道同名、同组时，你的地址会作为第一条线路
+# - 同一个频道写多次（同名同组）= 多条线路，App 里可以切换
+# - 需要 Referer / UA 的源，在地址上一行加：
+#   #EXTVLCOPT:http-referrer=https://example.com/
+#   #EXTVLCOPT:http-user-agent=Mozilla/5.0
+# - 以 # 开头、又不是 #EXTINF / #EXTVLCOPT 的行都是注释
+# ================================================================
+
+# 示例（删掉行首的 "# " 就会生效）：
+# #EXTINF:-1 group-title="香港",耀才财经
+# https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
