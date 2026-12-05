@@ -1,0 +1,73 @@
+name: 更新频道源
+
+on:
+  # 每天北京时间 03:17 拉取上游 + 测源
+  schedule:
+    - cron: '17 19 * * *'
+  # 在 GitHub 网页上手动点「Run workflow」
+  workflow_dispatch:
+    inputs:
+      check:
+        description: '是否测源'
+        type: boolean
+        default: true
+  # 你改了手工源 / 配置后，刷新备用订阅（mirror/）
+  push:
+    branches: [main]
+    paths:
+      - 'sources/**'
+      - 'site.config.json'
+      - 'scripts/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sources
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 拉取上游并测源
+        if: github.event_name != 'push'
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.check }}" = "false" ]; then
+            node scripts/update.mjs --no-check
+          else
+            node scripts/update.mjs
+          fi
+
+      - name: 生成订阅文件
+        run: node scripts/build.mjs --mirror
+
+      - name: 提交变更
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data mirror
+          if git diff --cached --quiet; then
+            echo "没有变化"
+            echo "CHANGED=0" >> "$GITHUB_ENV"
+          else
+            git commit -m "chore: 更新频道源 $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash
+            git push
+            echo "CHANGED=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: 刷新 jsDelivr 备用线路缓存
+        if: env.CHANGED == '1'
+        run: |
+          REPO="${{ github.repository }}"
+          for f in live.m3u live.json; do
+            curl -fsS "https://purge.jsdelivr.net/gh/${REPO}@main/mirror/${f}" > /dev/null || true
+          done
