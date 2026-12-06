@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-05T13:49:46.458Z",
+  "updatedAt": "2026-12-06T01:02:46.173Z",
   "source": "iptv-org/iptv",
-  "count": 713,
+  "count": 715,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7401,6 +7401,32 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/Poz3xfi.png",
       "url": "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Xinjiang TV 3",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "XinjiangTV3.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/l8S5qQB.png",
+      "url": "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Xinjiang TV 5",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "XinjiangTV5.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/PARupWK.png",
+      "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
       "referrer": "",
       "ua": ""
     },
