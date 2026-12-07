@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-06T01:02:46.173Z",
+  "updatedAt": "2026-12-07T01:18:48.362Z",
   "source": "iptv-org/iptv",
-  "count": 715,
+  "count": 717,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7431,6 +7431,45 @@
       "ua": ""
     },
     {
+      "name": "Xiamen Star TV China",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "XiamenStarTVChina.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/vDwOXvz.png",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Fujian Children's Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "FujianChildrensChannel.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/0lhiBNa.png",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Fujian Straits TV",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "FujianStraitsTV.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/oNM7aiL.png",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "douyu8",
       "quality": "",
       "tags": [],
@@ -7883,21 +7922,6 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/MXLuUoU.png",
       "url": "https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "RTHK TV 32 (港台電視32)",
-      "quality": "360p",
-      "tags": [
-        "Geo-blocked"
-      ],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "RTHKTV32.hk",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/MXLuUoU.png",
-      "url": "https://rthklive2-lh.akamaihd.net/i/rthk32_1@168450/master.m3u8",
       "referrer": "",
       "ua": ""
     },
