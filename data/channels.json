@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-07T01:18:48.362Z",
+  "updatedAt": "2026-12-08T06:31:37.248Z",
   "source": "iptv-org/iptv",
-  "count": 717,
+  "count": 719,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7466,6 +7466,32 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/oNM7aiL.png",
       "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "CETV-3",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "CETV3.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/nkXzRJ6.png",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Hunan Entertainment Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HunanEntertainmentChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
+      "url": "http://192.151.150.154/live/hnyl.m3u8",
       "referrer": "",
       "ua": ""
     },
