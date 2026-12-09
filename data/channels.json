@@ -1,6 +1,6 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-08T06:31:37.248Z",
+  "updatedAt": "2026-12-09T04:12:06.802Z",
   "source": "iptv-org/iptv",
   "count": 719,
   "streams": [
@@ -9105,19 +9105,6 @@
     },
     {
       "name": "KBS World",
-      "quality": "720p",
-      "tags": [],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "KBSWorld.kr",
-      "feed": "SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/9/98/NewsNetLogo2022.png",
-      "url": "https://stream8.cinerama.uz/1448/playlist.m3u8",
-      "referrer": "https://cinerama.uz/",
-      "ua": ""
-    },
-    {
-      "name": "KBS World",
       "quality": "576p",
       "tags": [],
       "group": "韩国",
@@ -9768,6 +9755,19 @@
       "feed": "SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/YTN_logo_2014.svg/960px-YTN_logo_2014.svg.png",
       "url": "http://202.60.106.14:21585/214/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "WBC TV",
+      "quality": "1080p",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "WBCTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/IkFev3L.png",
+      "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8",
       "referrer": "",
       "ua": ""
     }
