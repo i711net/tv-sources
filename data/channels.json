@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-11T09:49:46.765Z",
+  "updatedAt": "2026-12-12T10:13:04.831Z",
   "source": "iptv-org/iptv",
-  "count": 719,
+  "count": 720,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -9768,6 +9768,19 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/IkFev3L.png",
       "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HLCG-DTV",
+      "quality": "",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "HLCGDTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ABdmZMc.png",
+      "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
       "referrer": "",
       "ua": ""
     }
