@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-12T10:13:04.831Z",
+  "updatedAt": "2026-12-13T08:02:27.679Z",
   "source": "iptv-org/iptv",
-  "count": 720,
+  "count": 722,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -9781,6 +9781,32 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/ABdmZMc.png",
       "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HLKJ-DTV",
+      "quality": "",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "HLKJDTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/iAz0Psw.png",
+      "url": "https://media.jibs.co.kr/stream/1/play.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HLAO-DTV",
+      "quality": "",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "HLAODTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/uR0gScb.png",
+      "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8",
       "referrer": "",
       "ua": ""
     }
