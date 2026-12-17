@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-16T08:59:26.224Z",
+  "updatedAt": "2026-12-17T01:00:27.351Z",
   "source": "iptv-org/iptv",
-  "count": 722,
+  "count": 721,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -1146,19 +1146,6 @@
       "feed": "SD",
       "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
       "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Hebei TV",
-      "quality": "2160p",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "HebeiTV.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/Z5Ppzbi.png",
-      "url": "https://event.pull.hebtv.com/live/live101.m3u8",
       "referrer": "",
       "ua": ""
     },
