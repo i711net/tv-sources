@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-19T22:18:46.329Z",
+  "updatedAt": "2026-12-20T22:34:09.688Z",
   "source": "iptv-org/iptv",
-  "count": 723,
+  "count": 724,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7505,6 +7505,19 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/t8X4wPZ.png",
       "url": "http://221.120.140.115:8000/play/a01f",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Guizhou TV",
+      "quality": "2160p",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "GuizhouTV.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/nkcKCdr.png",
+      "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
       "referrer": "",
       "ua": ""
     },
