@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-22T01:37:13.328Z",
+  "updatedAt": "2026-12-22T23:56:02.783Z",
   "source": "iptv-org/iptv",
-  "count": 723,
+  "count": 725,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7522,6 +7522,32 @@
       "ua": ""
     },
     {
+      "name": "Changsha News Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "ChangshaNewsChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
+      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Hunan Politics & Law Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HunanPoliticsLawChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/cszfpd.jpg",
+      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "douyu8",
       "quality": "",
       "tags": [],
@@ -8681,7 +8707,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8694,7 +8720,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8707,7 +8733,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8720,7 +8746,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8733,7 +8759,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8746,7 +8772,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8759,7 +8785,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8772,7 +8798,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8",
       "referrer": "",
       "ua": ""
@@ -8785,7 +8811,7 @@
       "file": "kr",
       "tvgId": "ArirangTV.kr",
       "feed": "HD",
-      "logo": "https://i.imgur.com/kk2MdNC.png",
+      "logo": "https://i.imgur.com/Asu5pE9.png",
       "url": "https://freem3u.xyz/api/live/play.m3u8?vid=111",
       "referrer": "",
       "ua": ""
@@ -8798,7 +8824,7 @@
       "file": "kr",
       "tvgId": "ArirangUN.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/Jdy3WNm.png",
+      "logo": "",
       "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""

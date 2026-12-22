@@ -523,12 +523,12 @@
     "lastDeadDay": "2026-12-13"
   },
   "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8": {
-    "deadDays": 0,
+    "deadDays": 1,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "dead",
+    "detail": "HTTP 404",
     "lastOk": "2026-12-22",
-    "lastDeadDay": "2026-12-20"
+    "lastDeadDay": "2026-12-22"
   },
   "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv": {
     "deadDays": 0,
@@ -869,8 +869,8 @@
   "http://139.211.217.79:9004/hls/75/index.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8": {
@@ -1034,22 +1034,22 @@
   "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "http://hls.weathertv.cn/tslslive/qCFIfHB/hls/live_sd.m3u8": {
@@ -1176,15 +1176,15 @@
   "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8": {
@@ -1216,7 +1216,7 @@
     "deadDays": 2,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout",
+    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: 117.169.120.140:8080, timeout: 10000ms)",
     "lastDeadDay": "2026-12-10"
   },
   "http://183.207.248.71/gitv/live1/G_NEIMENGGU/G_NEIMENGGU": {
@@ -1278,7 +1278,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: 223.110.245.136:80, timeout: 10000ms)"
   },
   "http://uni6rtmp.tulix.tv:1935/vbstv/vbsabr.smil/chunklist_w1847269952_b204800.m3u8": {
     "deadDays": 0,
@@ -1357,7 +1357,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: 117.156.28.119:80, timeout: 10000ms)"
   },
   "http://hls-ott-zhibo.wasu.tv/live/442/index.m3u8": {
     "deadDays": 0,
@@ -1395,19 +1395,19 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://30539.hlsplay.aodianyun.com/lms_30539/tv_channel_295.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://30539.hlsplay.aodianyun.com/lms_30539/tv_channel_296.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221226996/index.m3u8": {
     "deadDays": 0,
@@ -1444,7 +1444,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://117.156.28.119/270000001111/1110000149/index.m3u8": {
     "deadDays": 0,
@@ -1456,7 +1456,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: 223.110.245.139:80, timeout: 10000ms)"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://112.25.48.68/live/program/live/jjkt/1300000/mnf.m3u8": {
     "deadDays": 0,
@@ -1699,13 +1699,13 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: dstpush1.retalltech.com:80, timeout: 10000ms)"
   },
   "http://dstpush1.retalltech.com/app/stream1.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: dstpush1.retalltech.com:80, timeout: 10000ms)"
   },
   "http://183.207.248.71/cntv/live1/wmyx/wmyx": {
     "deadDays": 0,
@@ -1888,8 +1888,8 @@
   "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "https://www.sgmsw.cn/videos/tv/201805/1308/9P424TC5M000AFO13CXK6GN6BOA889D2/hls/live.m3u8": {
@@ -2050,8 +2050,8 @@
   "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22"
   },
   "http://live.xtgdw.cn:1935/live/xtxc/playlist.m3u8": {
@@ -2796,7 +2796,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "CERT_HAS_EXPIRED certificate has expired"
   },
   "http://live.jiaodong.net:82/tvfushan/hls/tv_shenghuo.m3u8": {
     "deadDays": 0,
@@ -2847,7 +2847,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: 123.146.162.24:8017, timeout: 10000ms)"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://123.146.162.24:8017/Cz7WPb8/800/live.m3u8": {
     "deadDays": 0,
@@ -2965,31 +2965,31 @@
     "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv3stream.m3u8": {
-    "deadDays": 6,
+    "deadDays": 7,
     "lastCheck": "2026-12-22",
-    "last": "unsure",
-    "detail": "ECONNRESET read ECONNRESET",
-    "lastDeadDay": "2026-12-15"
+    "last": "dead",
+    "detail": "ECONNREFUSED fetch failed",
+    "lastDeadDay": "2026-12-22"
   },
   "http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv2stream.m3u8": {
-    "deadDays": 4,
+    "deadDays": 5,
     "lastCheck": "2026-12-22",
-    "last": "unsure",
-    "detail": "ECONNRESET read ECONNRESET",
-    "lastDeadDay": "2026-12-15"
+    "last": "dead",
+    "detail": "ECONNREFUSED fetch failed",
+    "lastDeadDay": "2026-12-22"
   },
   "http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8": {
-    "deadDays": 6,
+    "deadDays": 7,
     "lastCheck": "2026-12-22",
-    "last": "unsure",
-    "detail": "ECONNRESET read ECONNRESET",
-    "lastDeadDay": "2026-12-15"
+    "last": "dead",
+    "detail": "ECONNREFUSED fetch failed",
+    "lastDeadDay": "2026-12-22"
   },
   "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22",
     "lastDeadDay": "2026-12-12"
   },
@@ -3002,8 +3002,8 @@
   "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-22",
     "lastDeadDay": "2026-12-12"
   },
@@ -3235,37 +3235,37 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_349.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_350.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_354.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "HTTP 403"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8": {
     "deadDays": 0,
@@ -3289,13 +3289,13 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "HTTP 403"
   },
   "http://34766.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_305.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "HTTP 403"
   },
   "https://stream2.jlntv.cn/ja/sd/live.m3u8": {
     "deadDays": 0,
@@ -3636,8 +3636,8 @@
   "https://freem3u.xyz/api/live/play.m3u8?vid=9901": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "HTTP 502",
     "lastOk": "2026-12-22"
   },
   "http://103.172.187.30:12000/stream/mytv/null-2/master.m3u8": {
@@ -3799,7 +3799,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "EHOSTUNREACH connect EHOSTUNREACH 103.255.250.188:5002",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-14"
   },
   "https://fujitv4.mov3.co/hls/fujitv.m3u8": {
@@ -3834,7 +3834,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "EHOSTUNREACH connect EHOSTUNREACH 103.255.250.188:5002",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-14"
   },
   "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8": {
@@ -3895,8 +3895,8 @@
   "https://freem3u.xyz/api/live/play.m3u8?vid=106": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "HTTP 502",
     "lastOk": "2026-12-22"
   },
   "http://170.83.16.50/NHK_WORLD/index.m3u8": {
@@ -3980,7 +3980,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "EHOSTUNREACH connect EHOSTUNREACH 103.255.250.188:5002",
+    "detail": "TimeoutError The operation was aborted due to timeout",
     "lastOk": "2026-12-14"
   },
   "https://vod2.abn.co.kr/IPHONE/abn.m3u8": {
@@ -4084,8 +4084,8 @@
   "https://freem3u.xyz/api/live/play.m3u8?vid=111": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "ok",
-    "detail": "m3u8",
+    "last": "unsure",
+    "detail": "HTTP 502",
     "lastOk": "2026-12-22"
   },
   "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8": {
@@ -4229,9 +4229,9 @@
   "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout",
-    "lastOk": "2026-12-20"
+    "last": "ok",
+    "detail": "m3u8",
+    "lastOk": "2026-12-22"
   },
   "https://s28.qtcdn.co.kr/media/liveM3U8/idx/518045142/enc/1860408350/playlist.m3u8": {
     "deadDays": 0,
@@ -4305,14 +4305,14 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "EHOSTUNREACH connect EHOSTUNREACH 211.221.46.79:443"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
-    "last": "unsure",
-    "detail": "HTTP 403",
-    "lastOk": "2026-12-20"
+    "last": "ok",
+    "detail": "m3u8",
+    "lastOk": "2026-12-22"
   },
   "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8": {
     "deadDays": 0,
@@ -4357,7 +4357,7 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "EHOSTUNREACH connect EHOSTUNREACH 211.54.140.40:443"
+    "detail": "TimeoutError The operation was aborted due to timeout"
   },
   "https://wowza.jejumbc.com/live/tv_jejumbc/playlist.m3u8": {
     "deadDays": 0,
@@ -4424,13 +4424,13 @@
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate"
   },
   "https://shoppstream.nsmall.com/IPHONE/mobile.m3u8": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "unsure",
-    "detail": "TimeoutError The operation was aborted due to timeout"
+    "detail": "UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate"
   },
   "https://vod.obs.co.kr:444/live/obsstream1/tv.stream/playlist.m3u8": {
     "deadDays": 17,
@@ -4662,6 +4662,20 @@
     "lastOk": "2026-12-22"
   },
   "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8": {
+    "deadDays": 0,
+    "lastCheck": "2026-12-22",
+    "last": "ok",
+    "detail": "m3u8",
+    "lastOk": "2026-12-22"
+  },
+  "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo": {
+    "deadDays": 0,
+    "lastCheck": "2026-12-22",
+    "last": "ok",
+    "detail": "m3u8",
+    "lastOk": "2026-12-22"
+  },
+  "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA": {
     "deadDays": 0,
     "lastCheck": "2026-12-22",
     "last": "ok",
