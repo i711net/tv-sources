@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-20T22:34:09.688Z",
+  "updatedAt": "2026-12-22T01:37:13.328Z",
   "source": "iptv-org/iptv",
-  "count": 724,
+  "count": 723,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -8220,19 +8220,6 @@
       "feed": "",
       "logo": "",
       "url": "https://live3.tdm.com.mo/tv/ch21.live/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Cartoon Network HD",
-      "quality": "",
-      "tags": [],
-      "group": "日本",
-      "file": "jp",
-      "tvgId": "CartoonNetwork.jp",
-      "feed": "HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-      "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
       "referrer": "",
       "ua": ""
     },
