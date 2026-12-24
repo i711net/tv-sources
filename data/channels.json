@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-23T23:47:32.950Z",
+  "updatedAt": "2026-12-24T23:36:26.620Z",
   "source": "iptv-org/iptv",
-  "count": 721,
+  "count": 730,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -8103,6 +8103,110 @@
       "ua": ""
     },
     {
+      "name": "ViuTV",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "ViuTV.hk",
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "ViuTVsix",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "ViuTVsix.hk",
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HOY 76",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "HOY76.hk",
+      "feed": "SD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HOY 77",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "HOY77.hk",
+      "feed": "SD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HOY 78",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "HOY78.hk",
+      "feed": "SD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "now Baogu Movies",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "nowBaoguMovies.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/3BnztrM.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "now Baogu Superstars",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "nowBaoguSuperstars.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/d2atGOi.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "now Chinese Drama Channel",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "nowChineseDramaChannel.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/yNPdhWu.png",
+      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Canal Macau Ch. 92",
       "quality": "720p",
       "tags": [
@@ -8614,7 +8718,7 @@
       "file": "kr",
       "tvgId": "ArirangRadio.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/dtfiG9k.png",
+      "logo": "https://i.imgur.com/5lPfpmV.png",
       "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8627,7 +8731,7 @@
       "file": "kr",
       "tvgId": "ArirangRadio.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/dtfiG9k.png",
+      "logo": "https://i.imgur.com/5lPfpmV.png",
       "url": "http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8640,7 +8744,7 @@
       "file": "kr",
       "tvgId": "ArirangRadio.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/dtfiG9k.png",
+      "logo": "https://i.imgur.com/5lPfpmV.png",
       "url": "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8653,7 +8757,7 @@
       "file": "kr",
       "tvgId": "ArirangRadio.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/dtfiG9k.png",
+      "logo": "https://i.imgur.com/5lPfpmV.png",
       "url": "http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -8666,7 +8770,7 @@
       "file": "kr",
       "tvgId": "ArirangRadio.kr",
       "feed": "SD",
-      "logo": "https://i.imgur.com/dtfiG9k.png",
+      "logo": "https://i.imgur.com/5lPfpmV.png",
       "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
@@ -9792,6 +9896,21 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/uR0gScb.png",
       "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "NS Shop+",
+      "quality": "720p",
+      "tags": [
+        "Geo-blocked"
+      ],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "NSShopPlus.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/7KmXNci.png",
+      "url": "https://shoppstream.nsmall.com/IPHONE/mobile.m3u8",
       "referrer": "",
       "ua": ""
     }
