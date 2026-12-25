@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-24T23:36:26.620Z",
+  "updatedAt": "2026-12-25T23:30:26.613Z",
   "source": "iptv-org/iptv",
-  "count": 730,
+  "count": 729,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -191,19 +191,6 @@
       "ua": ""
     },
     {
-      "name": "CGTN Documentary",
-      "quality": "1080p",
-      "tags": [],
-      "group": "CGTN",
-      "file": "cn_cgtn",
-      "tvgId": "CGTNDocumentary.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/JHv0WxM.png",
-      "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
       "name": "CGTN",
       "quality": "1080p",
       "tags": [],
@@ -230,6 +217,19 @@
       "ua": ""
     },
     {
+      "name": "CGTN Documentary",
+      "quality": "1080p",
+      "tags": [],
+      "group": "CGTN",
+      "file": "cn_cgtn",
+      "tvgId": "CGTNDocumentary.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/JHv0WxM.png",
+      "url": "https://english-livebkali.cgtn.com/live/doccgtn.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "CGTN French",
       "quality": "1080p",
       "tags": [],
@@ -239,6 +239,19 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/BwhledK.png",
       "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "CGTN Global Biz",
+      "quality": "1080p",
+      "tags": [],
+      "group": "CGTN",
+      "file": "cn_cgtn",
+      "tvgId": "CGTNGlobalBiz.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/qBmomnF.png",
+      "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -269,6 +282,19 @@
       "ua": ""
     },
     {
+      "name": "China en Vivo",
+      "quality": "1080p",
+      "tags": [],
+      "group": "CGTN",
+      "file": "cn_cgtn",
+      "tvgId": "ChinaenVivo.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/xN3thUv.png",
+      "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "China Travel",
       "quality": "1080p",
       "tags": [],
@@ -278,45 +304,6 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/vSgY3CD.png",
       "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "CGTN Global Biz",
-      "quality": "1080p",
-      "tags": [],
-      "group": "CGTN",
-      "file": "cn_cgtn",
-      "tvgId": "CGTNGlobalBiz.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/qBmomnF.png",
-      "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Discovering China",
-      "quality": "1080p",
-      "tags": [],
-      "group": "CGTN",
-      "file": "cn_cgtn",
-      "tvgId": "DiscoveringChina.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/wr2bLaA.png",
-      "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Close-Up China",
-      "quality": "1080p",
-      "tags": [],
-      "group": "CGTN",
-      "file": "cn_cgtn",
-      "tvgId": "CloseUpChina.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/Erol9gj.png",
-      "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -334,15 +321,28 @@
       "ua": ""
     },
     {
-      "name": "China en Vivo",
+      "name": "Close-Up China",
       "quality": "1080p",
       "tags": [],
       "group": "CGTN",
       "file": "cn_cgtn",
-      "tvgId": "ChinaenVivo.cn",
+      "tvgId": "CloseUpChina.cn",
       "feed": "SD",
-      "logo": "https://i.imgur.com/xN3thUv.png",
-      "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
+      "logo": "https://i.imgur.com/Erol9gj.png",
+      "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Discovering China",
+      "quality": "1080p",
+      "tags": [],
+      "group": "CGTN",
+      "file": "cn_cgtn",
+      "tvgId": "DiscoveringChina.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/wr2bLaA.png",
+      "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -425,6 +425,19 @@
       "feed": "SD",
       "logo": "https://bread-tv.com/uploads/allimg/241202/9_1836542371.png",
       "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "BRTV Kaku Childrens Channel",
+      "quality": "1080p",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "BRTVKakuChildrensChannel.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/t8X4wPZ.png",
+      "url": "http://221.120.140.115:8000/play/a01f",
       "referrer": "",
       "ua": ""
     },
@@ -862,6 +875,19 @@
       "ua": ""
     },
     {
+      "name": "CETV-3",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "CETV3.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/nkXzRJ6.png",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "CGTN",
       "quality": "1080p",
       "tags": [],
@@ -897,6 +923,19 @@
       "feed": "SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png",
       "url": "https://0472.org/hls/cgtn.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "CGTN",
+      "quality": "720p",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "CGTN.cn",
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png",
+      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -953,6 +992,19 @@
       "ua": ""
     },
     {
+      "name": "Changsha News Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "ChangshaNewsChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
+      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Chaozhou Public Channel",
       "quality": "",
       "tags": [],
@@ -990,6 +1042,19 @@
       "feed": "SD",
       "logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",
       "url": "http://hwapi.yntv.net/ew265l/848y54.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "CND Film Discovery Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "CNDFilmDiscoveryChannel.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/2FJfPDx.png",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
       "referrer": "",
       "ua": ""
     },
@@ -1072,6 +1137,19 @@
       "ua": ""
     },
     {
+      "name": "Fujian Children's Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "FujianChildrensChannel.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/0lhiBNa.png",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Fujian Comprehensive Channel",
       "quality": "",
       "tags": [],
@@ -1081,6 +1159,19 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/rePTGa6.png",
       "url": "http://120.39.52.202:5140/福建综合",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Fujian Straits TV",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "FujianStraitsTV.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/oNM7aiL.png",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -1124,6 +1215,32 @@
       "ua": ""
     },
     {
+      "name": "Guizhou TV",
+      "quality": "2160p",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "GuizhouTV.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/nkcKCdr.png",
+      "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Harbin Comprehensive News Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HarbinComprehensiveNewsChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Harbin Comprehensive News Channel",
       "quality": "",
       "tags": [],
@@ -1133,6 +1250,19 @@
       "feed": "SD",
       "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
       "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Harbin Movie Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HarbinMovieChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -1159,6 +1289,32 @@
       "feed": "SD",
       "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
       "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Hunan Entertainment Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HunanEntertainmentChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
+      "url": "http://192.151.150.154/live/hnyl.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Hunan Politics & Law Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HunanPoliticsLawChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/cszfpd.jpg",
+      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
       "referrer": "",
       "ua": ""
     },
@@ -1702,6 +1858,19 @@
       "ua": ""
     },
     {
+      "name": "Xiamen Star TV China",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "XiamenStarTVChina.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/vDwOXvz.png",
+      "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Xinjiang TV 1",
       "quality": "",
       "tags": [],
@@ -1869,6 +2038,21 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/NtvfnVV.png",
       "url": "http://php.jdshipin.com:8880/xztv.php?id=zy",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Yanbian Cinese Comprehensive Channel",
+      "quality": "",
+      "tags": [
+        "Not 24/7"
+      ],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "YanbianCineseComprehensiveChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+      "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -7325,216 +7509,6 @@
       "ua": ""
     },
     {
-      "name": "Yanbian Cinese Comprehensive Channel",
-      "quality": "",
-      "tags": [
-        "Not 24/7"
-      ],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "YanbianCineseComprehensiveChannel.cn",
-      "feed": "SD",
-      "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
-      "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "CND Film Discovery Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "CNDFilmDiscoveryChannel.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/2FJfPDx.png",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Xinjiang TV 3",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "XinjiangTV3.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/l8S5qQB.png",
-      "url": "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Xinjiang TV 5",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "XinjiangTV5.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/PARupWK.png",
-      "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Xiamen Star TV China",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "XiamenStarTVChina.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/vDwOXvz.png",
-      "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Fujian Children's Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "FujianChildrensChannel.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/0lhiBNa.png",
-      "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Fujian Straits TV",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "FujianStraitsTV.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/oNM7aiL.png",
-      "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "CETV-3",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "CETV3.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/nkXzRJ6.png",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Hunan Entertainment Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "HunanEntertainmentChannel.cn",
-      "feed": "SD",
-      "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
-      "url": "http://192.151.150.154/live/hnyl.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "CGTN",
-      "quality": "720p",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "CGTN.cn",
-      "feed": "SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Estrella_TV_Logo_2020.png/500px-Estrella_TV_Logo_2020.png",
-      "url": "https://cdn-6.nxplay.com.br/CGTN/index.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "BRTV Kaku Childrens Channel",
-      "quality": "1080p",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "BRTVKakuChildrensChannel.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/t8X4wPZ.png",
-      "url": "http://221.120.140.115:8000/play/a01f",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Guizhou TV",
-      "quality": "2160p",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "GuizhouTV.cn",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/nkcKCdr.png",
-      "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Changsha News Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "ChangshaNewsChannel.cn",
-      "feed": "SD",
-      "logo": "https://www.tvchinese.net/uploads/tv/csxwpd.jpg",
-      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Hunan Politics & Law Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "HunanPoliticsLawChannel.cn",
-      "feed": "SD",
-      "logo": "https://www.tvchinese.net/uploads/tv/cszfpd.jpg",
-      "url": "https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Harbin Comprehensive News Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "HarbinComprehensiveNewsChannel.cn",
-      "feed": "SD",
-      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-      "url": "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Harbin Movie Channel",
-      "quality": "",
-      "tags": [],
-      "group": "内地",
-      "file": "cn",
-      "tvgId": "HarbinMovieChannel.cn",
-      "feed": "SD",
-      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
-      "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
       "name": "douyu8",
       "quality": "",
       "tags": [],
@@ -7795,6 +7769,19 @@
       "ua": ""
     },
     {
+      "name": "Celestial Classic Movies",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "CelestialClassicMovies.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/1VhXilw.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Acccm",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Celestial Movies",
       "quality": "576i",
       "tags": [],
@@ -7817,6 +7804,45 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/lPYxsUr.png",
       "url": "http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HOY 76",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "HOY76.hk",
+      "feed": "SD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HOY 77",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "HOY77.hk",
+      "feed": "SD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HOY 78",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "HOY78.hk",
+      "feed": "SD",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78",
       "referrer": "",
       "ua": ""
     },
@@ -7942,6 +7968,45 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/laGiFM1.png",
       "url": "http://103.172.187.30:12000/stream/mytv/null-10/master.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "now Baogu Movies",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "nowBaoguMovies.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/3BnztrM.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "now Baogu Superstars",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "nowBaoguSuperstars.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/d2atGOi.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "now Chinese Drama Channel",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "nowChineseDramaChannel.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/yNPdhWu.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
       "referrer": "",
       "ua": ""
     },
@@ -8077,6 +8142,32 @@
       "ua": ""
     },
     {
+      "name": "ViuTV",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "ViuTV.hk",
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "ViuTVsix",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "ViuTVsix.hk",
+      "feed": "SD",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png",
+      "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "凤凰资讯",
       "quality": "720p",
       "tags": [],
@@ -8099,110 +8190,6 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/GVYSSgm.png",
       "url": "http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "ViuTV",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "ViuTV.hk",
-      "feed": "SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/ViuTV_logo.svg/960px-ViuTV_logo.svg.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "ViuTVsix",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "ViuTVsix.hk",
-      "feed": "SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "HOY 76",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "HOY76.hk",
-      "feed": "SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "HOY 77",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "HOY77.hk",
-      "feed": "SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "HOY 78",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "HOY78.hk",
-      "feed": "SD",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "now Baogu Movies",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "nowBaoguMovies.hk",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/3BnztrM.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "now Baogu Superstars",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "nowBaoguSuperstars.hk",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/d2atGOi.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "now Chinese Drama Channel",
-      "quality": "",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "nowChineseDramaChannel.hk",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/yNPdhWu.png",
-      "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
       "referrer": "",
       "ua": ""
     },
@@ -8336,6 +8323,19 @@
       "logo": "https://i.imgur.com/5LNZeVq.png",
       "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
       "referrer": "http://japan.cgntv.net/HD_player_jp.html",
+      "ua": ""
+    },
+    {
+      "name": "CNNj",
+      "quality": "1080p",
+      "tags": [],
+      "group": "日本",
+      "file": "jp",
+      "tvgId": "CNNj.jp",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/Ft6wEdO.png",
+      "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
+      "referrer": "",
       "ua": ""
     },
     {
@@ -8685,19 +8685,6 @@
       "ua": ""
     },
     {
-      "name": "CNNj",
-      "quality": "1080p",
-      "tags": [],
-      "group": "日本",
-      "file": "jp",
-      "tvgId": "CNNj.jp",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/Ft6wEdO.png",
-      "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
-      "referrer": "",
-      "ua": ""
-    },
-    {
       "name": "ABN TV",
       "quality": "720p",
       "tags": [],
@@ -8789,6 +8776,19 @@
       "ua": ""
     },
     {
+      "name": "Arirang TV UN",
+      "quality": "1080p",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "ArirangTV.kr",
+      "feed": "UN",
+      "logo": "https://i.imgur.com/Jdy3WNm.png",
+      "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Arirang TV World",
       "quality": "1080p",
       "tags": [],
@@ -8876,19 +8876,6 @@
       "feed": "World",
       "logo": "https://i.imgur.com/5Aoithj.png",
       "url": "https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Arirang TV UN",
-      "quality": "1080p",
-      "tags": [],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "ArirangTV.kr",
-      "feed": "UN",
-      "logo": "https://i.imgur.com/Jdy3WNm.png",
-      "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -9163,6 +9150,45 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/f1tz5fg.png",
       "url": "http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HLAO-DTV",
+      "quality": "",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "HLAODTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/uR0gScb.png",
+      "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HLCG-DTV",
+      "quality": "",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "HLCGDTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/ABdmZMc.png",
+      "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "HLKJ-DTV",
+      "quality": "",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "HLKJDTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/iAz0Psw.png",
+      "url": "https://media.jibs.co.kr/stream/1/play.m3u8",
       "referrer": "",
       "ua": ""
     },
@@ -9572,6 +9598,21 @@
       "ua": ""
     },
     {
+      "name": "NS Shop+",
+      "quality": "720p",
+      "tags": [
+        "Geo-blocked"
+      ],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "NSShopPlus.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/7KmXNci.png",
+      "url": "https://shoppstream.nsmall.com/IPHONE/mobile.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "OBS Gyeongin TV (OBS경인TV)",
       "quality": "540p",
       "tags": [
@@ -9822,6 +9863,19 @@
       "ua": ""
     },
     {
+      "name": "WBC TV",
+      "quality": "1080p",
+      "tags": [],
+      "group": "韩国",
+      "file": "kr",
+      "tvgId": "WBCTV.kr",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/IkFev3L.png",
+      "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "YTN",
       "quality": "720p",
       "tags": [],
@@ -9844,73 +9898,6 @@
       "feed": "SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/YTN_logo_2014.svg/960px-YTN_logo_2014.svg.png",
       "url": "http://202.60.106.14:21585/214/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "WBC TV",
-      "quality": "1080p",
-      "tags": [],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "WBCTV.kr",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/IkFev3L.png",
-      "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "HLCG-DTV",
-      "quality": "",
-      "tags": [],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "HLCGDTV.kr",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/ABdmZMc.png",
-      "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "HLKJ-DTV",
-      "quality": "",
-      "tags": [],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "HLKJDTV.kr",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/iAz0Psw.png",
-      "url": "https://media.jibs.co.kr/stream/1/play.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "HLAO-DTV",
-      "quality": "",
-      "tags": [],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "HLAODTV.kr",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/uR0gScb.png",
-      "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "NS Shop+",
-      "quality": "720p",
-      "tags": [
-        "Geo-blocked"
-      ],
-      "group": "韩国",
-      "file": "kr",
-      "tvgId": "NSShopPlus.kr",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/7KmXNci.png",
-      "url": "https://shoppstream.nsmall.com/IPHONE/mobile.m3u8",
       "referrer": "",
       "ua": ""
     }
