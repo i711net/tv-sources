@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-25T23:30:26.613Z",
+  "updatedAt": "2026-12-26T22:54:01.031Z",
   "source": "iptv-org/iptv",
-  "count": 729,
+  "count": 728,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -8561,19 +8561,6 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png",
       "url": "https://nhk.lls.pbs.org/index.m3u8",
       "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "Nippon TV",
-      "quality": "",
-      "tags": [],
-      "group": "日本",
-      "file": "jp",
-      "tvgId": "NipponTV.jp",
-      "feed": "JOAXDTV",
-      "logo": "https://i.imgur.com/IxD8V5X.png",
-      "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
-      "referrer": "https://mov3.co/",
       "ua": ""
     },
     {
