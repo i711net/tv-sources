@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-27T22:59:14.482Z",
+  "updatedAt": "2026-12-29T02:33:08.559Z",
   "source": "iptv-org/iptv",
-  "count": 728,
+  "count": 729,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7505,6 +7505,19 @@
       "feed": "",
       "logo": "",
       "url": "http://183.207.248.71/cntv/live1/HD-2500k-1080P-heilongjiangstv/HD-2500k-1080P-heilongjiangstv",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Harbin Lifestyle Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "HarbinLifestyleChannel.cn",
+      "feed": "SD",
+      "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
+      "url": "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8",
       "referrer": "",
       "ua": ""
     },
