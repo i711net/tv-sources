@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-29T02:33:08.559Z",
+  "updatedAt": "2026-12-30T00:50:43.355Z",
   "source": "iptv-org/iptv",
-  "count": 729,
+  "count": 730,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7518,6 +7518,19 @@
       "feed": "SD",
       "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
       "url": "http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Beijing Satellite TV HD",
+      "quality": "2160p",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "BeijingSatelliteTV.cn",
+      "feed": "HD",
+      "logo": "https://i.imgur.com/vsktAez.png",
+      "url": "http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR",
       "referrer": "",
       "ua": ""
     },
