@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-30T00:50:43.355Z",
+  "updatedAt": "2026-12-31T00:33:04.520Z",
   "source": "iptv-org/iptv",
-  "count": 730,
+  "count": 736,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7535,6 +7535,58 @@
       "ua": ""
     },
     {
+      "name": "Chaozhou Comprehensive Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "ChaozhouComprehensiveChannel.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/S7GlCi4.png",
+      "url": "http://27.41.251.17:1080/hls/503/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "CHC Home Theater",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "CHCHomeTheater.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/AwBldBE.png",
+      "url": "http://27.41.251.17:1080/hls/525/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "CHC Action",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "CHCAction.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/AuiVcyh.png",
+      "url": "http://27.41.251.17:1080/hls/523/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Global Travel Channel",
+      "quality": "",
+      "tags": [],
+      "group": "内地",
+      "file": "cn",
+      "tvgId": "GlobalTravelChannel.cn",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/7qpMDZx.png",
+      "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "douyu8",
       "quality": "",
       "tags": [],
@@ -8216,6 +8268,32 @@
       "feed": "SD",
       "logo": "https://i.imgur.com/GVYSSgm.png",
       "url": "http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Jade",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "Jade.hk",
+      "feed": "SD",
+      "logo": "https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png",
+      "url": "http://27.41.251.17:1080/hls/541/index.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "Pearl",
+      "quality": "",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "Pearl.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/UPdcMkW.png",
+      "url": "http://27.41.251.17:1080/hls/568/index.m3u8",
       "referrer": "",
       "ua": ""
     },
