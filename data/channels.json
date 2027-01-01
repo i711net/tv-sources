@@ -1,8 +1,8 @@
 {
   "_说明": "由 scripts/update.mjs 自动生成，不要手改。要加频道请改 sources/manual.m3u",
-  "updatedAt": "2026-12-31T00:33:04.520Z",
+  "updatedAt": "2027-01-01T00:49:54.265Z",
   "source": "iptv-org/iptv",
-  "count": 736,
+  "count": 735,
   "streams": [
     {
       "name": "CCTV+ 1",
@@ -7998,19 +7998,6 @@
       "ua": ""
     },
     {
-      "name": "KIX",
-      "quality": "1080p",
-      "tags": [],
-      "group": "香港",
-      "file": "hk",
-      "tvgId": "KIX.hk",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/zWcUAdb.png",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
-      "referrer": "",
-      "ua": ""
-    },
-    {
       "name": "Mei Ah Movie Channel",
       "quality": "1080p",
       "tags": [],
@@ -8298,6 +8285,19 @@
       "ua": ""
     },
     {
+      "name": "KIX",
+      "quality": "1080p",
+      "tags": [],
+      "group": "香港",
+      "file": "hk",
+      "tvgId": "KIX.hk",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/zWcUAdb.png",
+      "url": "http://136.239.159.20:6610/001/2/ch00000090990000001263/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqszdaNqmegxz2VkIuTd%2B31ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001583&contentid=ch00000000000000001583&videoid=ch00000090990000001263&recommendtype=0&userid=1319115127597&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=D4NMMH3RZQXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+      "referrer": "",
+      "ua": ""
+    },
+    {
       "name": "Canal Macau Ch. 92",
       "quality": "720p",
       "tags": [
@@ -8430,19 +8430,6 @@
       "ua": ""
     },
     {
-      "name": "CNNj",
-      "quality": "1080p",
-      "tags": [],
-      "group": "日本",
-      "file": "jp",
-      "tvgId": "CNNj.jp",
-      "feed": "SD",
-      "logo": "https://i.imgur.com/Ft6wEdO.png",
-      "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
-      "referrer": "",
-      "ua": ""
-    },
-    {
       "name": "Disney Channel",
       "quality": "",
       "tags": [],
@@ -8506,19 +8493,6 @@
       "feed": "",
       "logo": "",
       "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/hevc/playlist.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "MTV",
-      "quality": "",
-      "tags": [],
-      "group": "日本",
-      "file": "jp",
-      "tvgId": "MTV.jp",
-      "feed": "SD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-      "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
       "referrer": "",
       "ua": ""
     },
@@ -8623,19 +8597,6 @@
       "feed": "SD",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png",
       "url": "https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8",
-      "referrer": "",
-      "ua": ""
-    },
-    {
-      "name": "NHK World-Japan HD",
-      "quality": "1080p",
-      "tags": [],
-      "group": "日本",
-      "file": "jp",
-      "tvgId": "NHKWorldJapan.jp",
-      "feed": "HD",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/960px-PBS_Kids_logo_%282022%29.svg.png",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
       "referrer": "",
       "ua": ""
     },
@@ -8772,6 +8733,32 @@
       "feed": "JOYIDTV",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",
       "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "BS Fuji",
+      "quality": "1080p",
+      "tags": [],
+      "group": "日本",
+      "file": "jp",
+      "tvgId": "BSFuji.jp",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/GzdCXAJ.png",
+      "url": "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+      "referrer": "",
+      "ua": ""
+    },
+    {
+      "name": "NHK BS",
+      "quality": "1080p",
+      "tags": [],
+      "group": "日本",
+      "file": "jp",
+      "tvgId": "NHKBS.jp",
+      "feed": "SD",
+      "logo": "https://i.imgur.com/t0uZcSR.png",
+      "url": "http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
       "referrer": "",
       "ua": ""
     },
